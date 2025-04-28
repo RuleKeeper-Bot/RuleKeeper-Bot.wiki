@@ -1,0 +1,41 @@
+## Bot Features:
+
+    Custom Commands: Add, edit, and remove commands directly from Discord or through the dashboard.
+    Moderation:
+        Ban, kick, deafen, timeout, and softban users.
+        Unban, undeafen, and untimeout users.
+        Warn users and track their warnings.
+        Remove warnings.
+        Automatically timeout or ban users who accumulate too many warnings.
+        Purge messages.
+    Auto Moderation:
+        Detects and mitigates spam (message and mention spam detection).
+        Blocks words that you can set and DM users when they say a blocked word.
+    Logging: Tracks various server events.
+    Leveling:
+        Role rewards.
+        XP boosting for certain roles.
+        Custom XP ranges.
+        Custom cooldown.
+    Ban Appeals:
+        Send ban appeals to a channel.
+        Approve and reject an appeal directly in the channel.
+
+## Dashboard Features:
+
+    Login Using Discord OAuth: View all servers you have access to edit.
+    Admin Login/Logout: Edit any server (that your version of the bot is in) using an admin password.
+    Custom Commands: Add, edit, and remove custom commands.
+    Command Syncing: Update bot commands instantly.
+    Logging Control: Enable or disable individual logging options.
+    Manage Blocked Words:
+        Add, edit, and remove blocked words.
+        Edit the embed that gets sent to the user when they say a blocked word.
+    Manage Leveling: Customize XP ranges, boosts, and level embed.
+    Leaderboard: View a server leaderboard.
+    Appeal Forms: Make custom ban/kick/timeout appeal forms with a simple question builder.
+    Ban Appeals: View, approve, and deny ban appeals.
+    Banned Users:
+        View a list of banned users.
+        Unban users.
+    Warned Users: View, edit, and delete warnings from a user.
