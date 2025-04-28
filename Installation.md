@@ -160,8 +160,8 @@ Once running, access the dashboard:
 ### Prerequisites
 Ensure you have the following installed:
 - **Git** (you have one of two options)
-  (Option 1) - Install [homebrew](https://brew.sh) and run: `brew install git`.
-  (Option 2) - Install [MacPorts](https://www.macports.org) and run: `sudo port install git`.
+  - (Option 1) Install [homebrew](https://brew.sh) and run: `brew install git`.
+  - (Option 2) Install [MacPorts](https://www.macports.org) and run: `sudo port install git`.
 - **Python**
   - Visit the [download page](https://www.python.org/downloads/macos) for python.
 
