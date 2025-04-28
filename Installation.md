@@ -221,5 +221,3 @@ Open up a terminal and follow the steps below.
 Once running, access the dashboard:
 - **Local access:** http://localhost:5000
 - **Remote access:** http://OtherPCsIPAddress:5000
-
-To detach from a screen session, press `Ctrl + A` then `Ctrl + D`.
