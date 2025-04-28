@@ -14,11 +14,13 @@ Ensure you have the following installed:
   - For other Linux distributions check the [git downloads page](https://git-scm.com/downloads/linux).
 - **Python**
   - For Debian/Ubuntu Linux run: `sudo apt install python3 python3-pip python3-venv`.
-  - For other Linux distributions just do a quick Google search.
+  - For other Linux distributions, refer to your distribution’s package manager or documentation.
+- **screen** (optional)
+  - If screen is not already installed, run: `sudo apt install screen` (Debian/Ubuntu) or check your distro's package manager.
 
 ### Setup
 
-Open up a terminal and follow the steps below.
+Open a **terminal** and follow the steps below.
 
 1. **Clone the repository:**
    ```bash
@@ -27,7 +29,7 @@ Open up a terminal and follow the steps below.
    ```
 
 2. **Create a Discord Bot:**
-   - Go to [Discord Developer Portal](https://discord.com/developers/applications).
+   - Go to [**Discord Developer Portal**](https://discord.com/developers/applications).
    - Create a new application and set up your bot.
 
 3. **Set up environment variables:**
@@ -47,6 +49,10 @@ Open up a terminal and follow the steps below.
    ENABLE_APPEALS=true
    ```
 
+> Replace all placeholder values (like GET_FROM_DISCORD_DEVELOPER_PORTAL) with the actual values from your Discord Developer Portal.
+
+> ⚠️ **Never share your .env file publicly — it contains sensitive secrets!**
+
 ### Running the Bot and Dashboard
 
 1. **Start a screen session:**
@@ -55,8 +61,7 @@ Open up a terminal and follow the steps below.
    ```
 2. **Make the virtual environment:**
    ```bash
-   cd rulekeeperbot
-   python3 -m venv env
+   python3 -m venv venv
    ```  
 3. **Activate the virtual environment:**
    ```bash
@@ -66,23 +71,27 @@ Open up a terminal and follow the steps below.
    ```bash
    pip install -r requirements.txt
    ```
-5. **Add your bot token:**
-   - Open `secrets.json` and replace the token with your bot's token.
-6. **Run the bot:**
+5. **Run the bot:**
    ```bash
    python main.py
    ```
-   
-Alternatively, run the bot and dashboard in the background without a screen session:
+
+> Note: If you edit any files after starting the bot, restart it to apply the changes.
+
+Alternatively, if you don't want to use a screen session, you can run the bot and dashboard in the background:
 ```bash
 nohup python main.py &
 ```
+
+> Note: Logs will be written to `nohup.out`.
 
 Once running, access the dashboard:
 - **Local access:** http://localhost:5000
 - **Remote access:** http://OtherPCsIPAddress:5000
 
 To detach from a screen session, press `Ctrl + A` then `Ctrl + D`.
+
+To reattach to your screen session later, run `screen -r rulekeeperbot`.
 
 ---
 
@@ -94,11 +103,11 @@ Ensure you have the following installed:
   - Visit the [download page](https://git-scm.com/downloads/win) for git and install the standalone version.
 - **Python**
   - Visit the [download page](https://www.python.org/downloads/windows) for python.
-  - When installing python make sure to add python to path and install pip.
+  - When installing python, make sure to **check the box** to "Add Python to PATH" and install pip.
 
 ### Setup
 
-Open up a command prompt as an administrator and follow the steps below.
+Open a **command prompt** as an administrator and follow the steps below.
 
 1. **Clone the repository:**
    ```bash
@@ -107,7 +116,7 @@ Open up a command prompt as an administrator and follow the steps below.
    ```
 
 2. **Create a Discord Bot:**
-   - Go to [Discord Developer Portal](https://discord.com/developers/applications).
+   - Go to [**Discord Developer Portal**](https://discord.com/developers/applications).
    - Create a new application and set up your bot.
 
 3. **Set up environment variables:**
@@ -127,27 +136,30 @@ Open up a command prompt as an administrator and follow the steps below.
    ENABLE_APPEALS=true
    ```
 
+> Replace all placeholder values (like GET_FROM_DISCORD_DEVELOPER_PORTAL) with the actual values from your Discord Developer Portal.
+
+> ⚠️ **Never share your .env file publicly — it contains sensitive secrets!**
+
 ### Running the Bot and Dashboard
 
 1. **Make the virtual environment:**
    ```bash
-   cd rulekeeperbot
-   python3 -m venv env
+   python -m venv venv
    ```  
 2. **Activate the virtual environment:**
    ```bash
-   source venv/bin/activate.bat
+   venv\Scripts\activate.bat
    ```
 3. **Install dependencies:**
    ```bash
    pip install -r requirements.txt
    ```
-4. **Add your bot token:**
-   - Open `secrets.json` and replace the token with your bot's token.
-5. **Run the bot:**
+4. **Run the bot:**
    ```bash
    python main.py
    ```
+
+> Note: If you edit any files after starting the bot, restart it to apply the changes.
 
 Once running, access the dashboard:
 - **Local access:** http://localhost:5000
@@ -167,7 +179,7 @@ Ensure you have the following installed:
 
 ### Setup
 
-Open up a terminal and follow the steps below.
+Open a **terminal** and follow the steps below.
 
 1. **Clone the repository:**
    ```bash
@@ -176,7 +188,7 @@ Open up a terminal and follow the steps below.
    ```
 
 2. **Create a Discord Bot:**
-   - Go to [Discord Developer Portal](https://discord.com/developers/applications).
+   - Go to [**Discord Developer Portal**](https://discord.com/developers/applications).
    - Create a new application and set up your bot.
 
 3. **Set up environment variables:**
@@ -196,12 +208,15 @@ Open up a terminal and follow the steps below.
    ENABLE_APPEALS=true
    ```
 
+> Replace all placeholder values (like GET_FROM_DISCORD_DEVELOPER_PORTAL) with the actual values from your Discord Developer Portal.
+
+> ⚠️ **Never share your .env file publicly — it contains sensitive secrets!**
+
 ### Running the Bot and Dashboard
 
 1. **Make the virtual environment:**
    ```bash
-   cd rulekeeperbot
-   python3 -m venv env
+   python3 -m venv venv
    ```  
 2. **Activate the virtual environment:**
    ```bash
@@ -211,13 +226,23 @@ Open up a terminal and follow the steps below.
    ```bash
    pip install -r requirements.txt
    ```
-4. **Add your bot token:**
-   - Open `secrets.json` and replace the token with your bot's token.
-5. **Run the bot:**
+4. **Run the bot:**
    ```bash
    python main.py
    ```
 
+> Note: If you get errors about `python` being version 2.x, always use `python3` instead.
+
+> Note: If you edit any files after starting the bot, restart it to apply the changes.
+
 Once running, access the dashboard:
 - **Local access:** http://localhost:5000
 - **Remote access:** http://OtherPCsIPAddress:5000
+
+---
+
+## Troubleshooting (all operating systems)
+
+- If you get "command not found" errors for `python`, try using `python3` instead (or vice versa).
+- If you get "ModuleNotFoundError", make sure your virtual environment is activated and dependencies are installed.
+- If your bot isn't responding after running `main.py`, double-check your `.env` variables.
