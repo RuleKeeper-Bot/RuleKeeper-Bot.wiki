@@ -205,7 +205,7 @@ Open up a terminal and follow the steps below.
    ```  
 2. **Activate the virtual environment:**
    ```bash
-   source venv/bin/activate.bat
+   source venv/bin/activate
    ```
 3. **Install dependencies:**
    ```bash
