@@ -1,3 +1,6 @@
+These are all of the features available in the current version of the RuleKeeper Discord bot and dashboard.
+&nbsp;
+
 ## Bot Features:
 
     Custom Commands: Add, edit, and remove commands directly from Discord or through the dashboard.
