@@ -2,7 +2,7 @@ These are all of the features available in the current version of the RuleKeeper
 
 &nbsp;
 
-## Bot Features:
+## Bot Features
 
     Custom Commands: Add, edit, and remove commands directly from Discord or through the dashboard.
     Moderation:
@@ -25,7 +25,7 @@ These are all of the features available in the current version of the RuleKeeper
         Send ban appeals to a channel.
         Approve and reject an appeal directly in the channel.
 
-## Dashboard Features:
+## Dashboard Features
 
     Login Using Discord OAuth: View all servers you have access to edit.
     Admin Login/Logout: Edit any server (that your version of the bot is in) using an admin password.
