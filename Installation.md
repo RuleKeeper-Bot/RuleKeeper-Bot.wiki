@@ -47,7 +47,7 @@ Open up a terminal and follow the steps below.
    ENABLE_APPEALS=true
    ```
 
-## Running the Bot and Dashboard
+### Running the Bot and Dashboard
 
 1. **Start a screen session:**
    ```bash
@@ -127,7 +127,7 @@ Open up a command prompt as an administrator and follow the steps below.
    ENABLE_APPEALS=true
    ```
 
-## Running the Bot and Dashboard
+### Running the Bot and Dashboard
 
 1. **Make the virtual environment:**
    ```bash
@@ -196,7 +196,7 @@ Open up a terminal and follow the steps below.
    ENABLE_APPEALS=true
    ```
 
-## Running the Bot and Dashboard
+### Running the Bot and Dashboard
 
 1. **Make the virtual environment:**
    ```bash
