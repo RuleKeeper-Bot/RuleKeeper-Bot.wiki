@@ -24,6 +24,9 @@ These are all of the features available in the current version of the RuleKeeper
     Ban Appeals:
         Send ban appeals to a channel.
         Approve and reject an appeal directly in the channel.
+    Custom message on an event:
+        Send an embed or text message when a user joins the server.
+        Send an embed or text message when a user leaves the server.
 
 ## Dashboard Features
 
@@ -43,3 +46,9 @@ These are all of the features available in the current version of the RuleKeeper
         View a list of banned users.
         Unban users.
     Warned Users: View, edit, and delete warnings from a user.
+    Welcome and goodbye messages:
+        Customize what the message says.
+        Choose if it will be a normal text or an embed.
+    Spam and Mention Detection:
+        Choose what roles and channels are excluded from spam detection.
+        Choose the amount of messages allowed and the frequency that it checks.
