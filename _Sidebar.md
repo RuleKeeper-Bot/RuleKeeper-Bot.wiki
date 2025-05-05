@@ -4,6 +4,9 @@
 ### [Home](https://github.com/Wesley-Playz/RuleKeeper-Bot/wiki)
 
 [Features](https://github.com/Wesley-Playz/RuleKeeper-Bot/wiki/Features)
+
 [Commands](https://github.com/Wesley-Playz/RuleKeeper-Bot/wiki/Commands)
+
 [Installation](https://github.com/Wesley-Playz/RuleKeeper-Bot/wiki/Installation)
+
 [Contributing](https://github.com/Wesley-Playz/RuleKeeper-Bot/wiki/Contributing)
