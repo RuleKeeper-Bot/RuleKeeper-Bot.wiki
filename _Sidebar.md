@@ -8,5 +8,8 @@
 ### [Commands](https://github.com/Wesley-Playz/RuleKeeper-Bot/wiki/Commands)
 
 ### [Installation](https://github.com/Wesley-Playz/RuleKeeper-Bot/wiki/Installation)
+#### - [Linux](https://github.com/Wesley-Playz/RuleKeeper-Bot/wiki/Installation#linux)
+#### - [Windows](https://github.com/Wesley-Playz/RuleKeeper-Bot/wiki/Installation#windows)
+#### - [macOS](https://github.com/Wesley-Playz/RuleKeeper-Bot/wiki/Installation#macos)
 
 ### [Contributing](https://github.com/Wesley-Playz/RuleKeeper-Bot/wiki/Contributing)
