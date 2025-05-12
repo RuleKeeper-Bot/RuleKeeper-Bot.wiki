@@ -31,7 +31,10 @@ These are all of the features available in the current version of the RuleKeeper
 ## Dashboard Features
 
     Login Using Discord OAuth: View all servers you have access to edit.
-    Admin Login/Logout: Edit any server (that your version of the bot is in) using an admin password.
+    Head Bot Admin Dashboard:
+        Login as a Head Bot Admin using the variables set in `.env`.
+        Add and delete Bot Admins, who can edit or remove any server that the bot is in.
+        Head Bot Admins can do the same things as Bot Admins while controlling what privileges Bot Admins have.
     Custom Commands: Add, edit, and remove custom commands.
     Command Syncing: Update bot commands instantly.
     Logging Control: Enable or disable individual logging options.
