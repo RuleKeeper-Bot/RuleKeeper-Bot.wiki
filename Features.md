@@ -4,7 +4,7 @@ These are all of the features available in the current version of the RuleKeeper
 
 ## Bot Features
 
-    Custom Commands:
+    **Custom Commands:**
         Add, edit, and remove commands directly from Discord or through the dashboard.
     Moderation:
         Ban, kick, deafen, timeout, and softban users.
