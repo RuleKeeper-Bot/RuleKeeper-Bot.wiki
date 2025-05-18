@@ -4,8 +4,15 @@
 ## [Home](https://github.com/Wesley-Playz/RuleKeeper-Bot/wiki)
 
 ### [Features](https://github.com/Wesley-Playz/RuleKeeper-Bot/wiki/Features)
+- #### [Bot Features](https://github.com/Wesley-Playz/RuleKeeper-Bot/wiki/Features#bot-features)
+- #### [Dashboard Features](https://github.com/Wesley-Playz/RuleKeeper-Bot/wiki/Features#dashboard-features)
 
 ### [Commands](https://github.com/Wesley-Playz/RuleKeeper-Bot/wiki/Commands)
+- #### [Moderation](https://github.com/Wesley-Playz/RuleKeeper-Bot/wiki/Commands#moderation)
+- #### [Utilities](https://github.com/Wesley-Playz/RuleKeeper-Bot/wiki/Commands#utilities)
+- #### [Leveling](https://github.com/Wesley-Playz/RuleKeeper-Bot/wiki/Commands#leveling)
+- #### [Music](https://github.com/Wesley-Playz/RuleKeeper-Bot/wiki/Music#music-commands)
+- #### [Debug](https://github.com/Wesley-Playz/RuleKeeper-Bot/wiki/Commands#debug)
 
 ### [Music](https://github.com/Wesley-Playz/RuleKeeper-Bot/wiki/Music)
 - #### [Required URL Formats](https://github.com/Wesley-Playz/RuleKeeper-Bot/wiki/Music#required-url-formats)
