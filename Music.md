@@ -1,4 +1,4 @@
-All of the music features and information.
+All music features and information for the RuleKeeper bot.
 
 &nbsp;
 
