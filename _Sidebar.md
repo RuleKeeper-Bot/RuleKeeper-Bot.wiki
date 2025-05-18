@@ -7,6 +7,10 @@
 
 ### [Commands](https://github.com/Wesley-Playz/RuleKeeper-Bot/wiki/Commands)
 
+### [Music](https://github.com/Wesley-Playz/RuleKeeper-Bot/wiki/Music)
+- #### [Required URL Formats](https://github.com/Wesley-Playz/RuleKeeper-Bot/wiki/Music#required-url-formats)
+- #### [Music Commands](https://github.com/Wesley-Playz/RuleKeeper-Bot/wiki/Music#music-commands)
+
 ### [Installation](https://github.com/Wesley-Playz/RuleKeeper-Bot/wiki/Installation)
 - #### [Linux](https://github.com/Wesley-Playz/RuleKeeper-Bot/wiki/Installation#linux)
 - #### [Windows](https://github.com/Wesley-Playz/RuleKeeper-Bot/wiki/Installation#windows)
