@@ -15,6 +15,11 @@ Ensure you have the following installed:
 - **Python**
   - For Debian/Ubuntu Linux run: `sudo apt install python3 python3-pip python3-venv`.
   - For other Linux distributions, refer to your distribution’s package manager or documentation.
+- **FFmpeg**
+  - For Debian/Ubuntu Linux run: `sudo apt install ffmpeg`.
+  - For Fedora Linux run: `sudo dnf install ffmpeg`.
+  - For Arch Linux run: `sudo pacman -S ffmpeg`.
+  - For other Linux distributions, refer to your distribution’s package manager or documentation.
 - **screen** (optional)
   - If screen is not already installed, run: `sudo apt install screen` (Debian/Ubuntu) or check your distro's package manager.
 
@@ -104,6 +109,9 @@ Ensure you have the following installed:
 - **Python**
   - Visit the [download page](https://www.python.org/downloads/windows) for python.
   - When installing python, make sure to **check the box** to "Add Python to PATH" and install pip.
+- **FFmpeg**
+  - Visit the [download page](https://github.com/BtbN/FFmpeg-Builds/releases) for FFmpeg and download the newest win64 release.
+  - Google how to add it to path.
 
 ### Setup
 
@@ -176,6 +184,8 @@ Ensure you have the following installed:
   - (Option 2) Install [MacPorts](https://www.macports.org) and run: `sudo port install git`.
 - **Python**
   - Visit the [download page](https://www.python.org/downloads/macos) for python.
+- **FFmpeg**
+  - Install [homebrew](https://brew.sh) and run: `brew install ffmpeg`.
 
 ### Setup
 
