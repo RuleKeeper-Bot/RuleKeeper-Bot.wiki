@@ -2,18 +2,9 @@ All music features and information for the RuleKeeper bot.
 
 &nbsp;
 
-## Required URL Formats
+## Required URL Format
 
-    SoundCloud - Direct track URL:
-        - "https://soundcloud.com/[artist-username]/[track-title-slug]"
-    Bandcamp - Direct track URL:
-        - "https://[artist].bandcamp.com/track/[track-name]"
-    Deezer - Mobile share link:
-        - "https://deezer.page.link/[share-id]"
-    Apple Music - Direct track link:
-        - "https://music.apple.com/[country]/album/[album-name]/[album-id]?i=[track-id]"
-    Amazon Music - Album link
-        - "https://music.amazon.com/albums/[album-id]"
+    "https://soundcloud.com/[artist-username]/[track-title-slug]"
 
 &nbsp;
 
